@@ -127,6 +127,12 @@ python3 smb_scanner.py 192.168.1.10 --auto-enum --relay --depth 3
 
 ```bash
 python3 test_anon.py <IP>
+
+smbclient //192.168.1.10/C$ -N                         
+smbclient //192.168.1.10/ADMIN$ -N                     
+smbclient //192.168.1.10/Users -N                         
+smbclient //192.168.1.10/Public -N                        
+smbclient //192.168.1.10/Dados -N  
 ```
 
 Testa 5 métodos de acesso anônimo e mostra resultado detalhado com shares acessíveis.
